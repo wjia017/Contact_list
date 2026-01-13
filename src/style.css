@@ -1,0 +1,164 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+/* Background */
+.app-bg {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #fce7f3,
+    #e0f2fe
+  );
+  padding: 40px 20px;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Header */
+.header {
+  margin-bottom: 40px;
+}
+
+.header h1 {
+  font-size: 2.6rem;
+  color: #1e293b;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  color: #475569;
+  font-size: 1rem;
+}
+
+/* Grid Layout */
+.main-grid {
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  gap: 30px;
+}
+
+/* Card Containers */
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 26px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Form */
+.card h3 {
+  margin-bottom: 20px;
+  color: #334155;
+}
+
+form input {
+  width: 100%;
+  padding: 13px 15px;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  font-size: 0.95rem;
+}
+
+form input:focus {
+  outline: none;
+  border-color: #7c3aed;
+  background: #faf5ff;
+}
+
+/* Buttons */
+button {
+  border: none;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.primary {
+  width: 100%;
+  padding: 13px;
+  background: linear-gradient(135deg, #7c3aed, #ec4899);
+  color: white;
+  font-weight: 500;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(236, 72, 153, 0.35);
+}
+
+.secondary {
+  margin-top: 10px;
+  width: 100%;
+  padding: 12px;
+  background: #f1f5f9;
+  color: #334155;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  font-size: 0.8rem;
+  color: #64748b;
+  padding-bottom: 12px;
+}
+
+td {
+  padding: 14px 0;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 0.95rem;
+}
+
+.actions {
+  display: flex;
+  gap: 14px;
+}
+
+/* Icons */
+.icon {
+  font-size: 1.15rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.icon:hover {
+  transform: scale(1.2);
+}
+
+.icon.edit {
+  color: #6366f1;
+}
+
+.icon.delete {
+  color: #ec4899;
+}
+
+/* Empty state */
+.empty {
+  color: #64748b;
+  font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .main-grid {
+    grid-template-columns: 1fr;
+  }
+}
